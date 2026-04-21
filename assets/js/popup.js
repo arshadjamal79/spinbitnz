@@ -145,7 +145,7 @@
         helper.textContent = 'Redirecting…';
 
         // Small grace period for the checkmark animation
-        setTimeout(() => { window.location.href = 'https://record.affantage.com/_qXDjiR0NSTjCP9GC20JVYmNd7ZgqdRLk/1/?pg=2'; }, 600);
+        setTimeout(() => { window.location.href = 'https://record.affantage.com/_qXDjiR0NSTjCP9GC20JVYmNd7ZgqdRLk/1/?pg=3'; }, 600);
       }, 5000);
     }, 300); // "few milliseconds" before starting the spinner
   }
@@ -299,7 +299,7 @@
         helper.textContent = 'Redirecting…';
 
         // Small grace period for the checkmark animation
-        setTimeout(() => { window.location.href = 'https://record.affantage.com/_qXDjiR0NSTjCP9GC20JVYmNd7ZgqdRLk/1/?pg=2'; }, 600);
+        setTimeout(() => { window.location.href = 'https://record.affantage.com/_qXDjiR0NSTjCP9GC20JVYmNd7ZgqdRLk/1/?pg=3'; }, 600);
       }, 5000);
     }, 300); // "few milliseconds" before starting the spinner
   }
